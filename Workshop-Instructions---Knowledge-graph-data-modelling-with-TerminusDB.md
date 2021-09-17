@@ -1,5 +1,3 @@
-# Knowledge graph data modelling with TerminusDB
-
 ## Prerequisites
 
 - Basic Python knowledge
